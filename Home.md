@@ -10,7 +10,7 @@ Chathran uses Lua scripting to initialize resources. This allows adding new cont
 
 Chathran will be a high-end video game with advanced graphics and a large world with abundant vegetation and a large population. From the user, it will require a dedicated gaming PC to run smoothly. The developers are expected to make any reasonable effort in order to keep Chathran highly scalable, for instance by using efficient search algorithms to reduce computational complexity.
 
-Chathran is intended to be platform independent, and the inclusion of platform-dependent code is done very sparsely and only when it cannot be avoided. Ideally, we link to third party libraries and let them do the platform-dependent things for us..
+Chathran is intended to be platform independent, and the inclusion of platform-dependent code is done very sparsely and only when it cannot be avoided. Ideally, we link to third party libraries and let them do the platform-dependent things for us.
 
 #### Chathran as free software
 
